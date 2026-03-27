@@ -1,4 +1,5 @@
-# Shiny App - DATA613 Assignment 7
+# DATA613 Assignment 7
+# Shiny App 
 # Inaya Ahmed
 
 
