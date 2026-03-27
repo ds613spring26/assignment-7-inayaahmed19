@@ -11,6 +11,10 @@ ui <- bootstrapPage(
   h3("Inaya"),
   
   numericInput('n', 'Number of obs', n),
+  
+  # Plot type selection
+  selectInput('plot_type', 'Select Plot Type',
+              choices = c('Histogram', 'Boxplot')),
   plotOutput('plot')
 )
 
