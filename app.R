@@ -1,9 +1,15 @@
+# Data613 Assignment 7 - Shiny App
+# Author: Inaya Ahmed
+
 # Global variables can go here
 n <- 200
 
 
 # Define the UI
 ui <- bootstrapPage(
+  # Displaying my name at top of app
+  h3("Inaya"),
+  
   numericInput('n', 'Number of obs', n),
   plotOutput('plot')
 )
