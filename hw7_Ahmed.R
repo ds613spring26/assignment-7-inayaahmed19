@@ -19,7 +19,7 @@ ui <- bootstrapPage(
 # Define the server code
 server <- function(input, output) {
   output$plot <- renderPlot({
-    boxplot(runif(input$n))
+    boxplot(runif(input$n), col = "red")
   })
 }
 
