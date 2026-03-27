@@ -15,6 +15,12 @@ ui <- bootstrapPage(
   # Plot type selection
   selectInput('plot_type', 'Select Plot Type',
               choices = c('Histogram', 'Boxplot')),
+  # Color selection
+  conditionalPanel(
+    condition = "input.plot_type == Boxplot'",
+    selectInput('color', 'Select Boxplot Color',
+                choices = c('red', 'green', 'blue', 'gray', 'pink'))
+),
   plotOutput('plot')
 )
 
