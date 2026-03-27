@@ -1,9 +1,8 @@
-# Shiny App
-# DATA613 Assignment 7
-# Author: Inaya Ahmed
+# Shiny App - DATA613 Assignment 7
+# Inaya Ahmed
 
 
-# Loading library
+# Loading library:
 library(shiny)
 
 # Global variables can go here
@@ -20,7 +19,7 @@ ui <- bootstrapPage(
 # Define the server code
 server <- function(input, output) {
   output$plot <- renderPlot({
-    boxplot(runif(input$n), col = "red")
+    hist(runif(input$n))
   })
 }
 
