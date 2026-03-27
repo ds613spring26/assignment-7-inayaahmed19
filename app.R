@@ -28,7 +28,11 @@ ui <- bootstrapPage(
 # Define the server code
 server <- function(input, output) {
   output$plot <- renderPlot({
-    hist(runif(input$n))
+    if (input$plot_type == 'Histogram') {
+      hist(runif(input$n))
+    } else {
+      boxplot(runif(input$n), col = input$color)
+    }
   })
 }
 
